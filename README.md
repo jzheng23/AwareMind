@@ -1,4 +1,3 @@
-My research app for INST408G Stress Study
+My research app for the <a href="https://doi.org/10.1145/3749507" title="">ambient display study.</a> 
 
-https://sites.google.com/umd.edu/awarefocus
 
